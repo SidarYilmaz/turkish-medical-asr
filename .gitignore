@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Veri ve model ciktilari (buyuk binary dosyalar repoya konmaz)
+data/*
+!data/README.md
+dataset_500/
+*.wav
+*.zip
+whisper-base-tr-medical/
+whisper-out/
+referans_sesler/
+
+# Isletim sistemi / editor
+.DS_Store
+.vscode/

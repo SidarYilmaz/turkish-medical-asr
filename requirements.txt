@@ -1,0 +1,14 @@
+# --- Sentetik veri uretimi (scripts/xtts_pc.py) ---
+TTS
+torch
+librosa
+soundfile
+scipy
+numpy
+
+# --- Whisper fine-tuning (notebooks/whisper_finetune_tr_medical_asr.ipynb) ---
+transformers
+accelerate
+peft
+datasets
+jiwer
