@@ -3,7 +3,8 @@
 Bu proje için üretilen sentetik tıbbi diktasyon ses veri seti, dosya boyutu nedeniyle bu
 repoda değil Kaggle'da barındırılmaktadır:
 
-**Kaggle:** [buraya veri seti linkini ekle]
+**Kaggle:** [https://www.kaggle.com/datasets/sidarylmaz/trke-tbbi-dikte-sentetik-ses-veri-seti]
+KVKK sebebi ile verisetinde sadece sentetik sesler mevcuttur. 
 
 ## Veri seti hakkında
 
